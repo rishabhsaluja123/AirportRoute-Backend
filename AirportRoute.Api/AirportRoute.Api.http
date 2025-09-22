@@ -1,0 +1,6 @@
+@AirportRoute.Api_HostAddress = http://localhost:5290
+
+GET {{AirportRoute.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
